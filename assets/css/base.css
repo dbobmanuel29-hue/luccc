@@ -629,3 +629,22 @@ html.js [data-reveal].is-visible{opacity:1;transform:none}
 .show__stage{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:center}
 .show__stage img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 16%;border-radius:22px;max-height:560px}
 @media (max-width:820px){.show__stage{grid-template-columns:1fr}.show__stage img{max-height:380px}}
+
+/* ---------- Rendering performance ---------- */
+/* Defer layout/paint work for long sections until they approach the viewport. */
+main > .section,
+main > .features,
+main > .split,
+main > .exclusive {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
+}
+img {
+  image-rendering: auto;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html.js [data-reveal] {
+    transition-duration: .55s;
+  }
+}
+
