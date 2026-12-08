@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wishlist | LUXE VOGUE</title>
+<meta name="description" content="Your saved LUXE VOGUE pieces.">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23E2530F'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='22' fill='%23ffffff'%3ELV%3C/text%3E%3C/svg%3E">
+</head>
+<body data-page="wishlist">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="siteHeader"></div>
+
+<main id="main">
+<section class="page-hero page-hero--slim">
+  <div class="page-hero__media"><img src="images/banners/banner-official.jpg" alt=""></div>
+  <div class="container page-hero__inner">
+    <nav aria-label="Breadcrumb"><ol class="breadcrumb breadcrumb--light"><li><a href="index.html">Home</a></li><li aria-current="page">Wishlist</li></ol></nav>
+    <span class="eyebrow" style="margin-top:18px">LUXE VOGUE</span>
+    <h1 class="page-hero__title" style="font-size:clamp(34px,4.6vw,68px)">Wishlist</h1>
+    <p class="page-hero__lead">Pieces you have saved on this device — add them to your bag whenever you are ready.</p>
+  </div>
+</section>
+<section class="section section--ivory section--tight">
+  <div class="container">
+    <div class="catalog__bar"><p class="catalog__count" id="wishCount" aria-live="polite"></p><div class="catalog__tools"><a class="btn btn--outline btn--sm" href="cart.html">Shopping bag</a></div></div>
+    <div class="grid-products" id="wishGrid"></div>
+  </div>
+</section>
+<section class="section section--beige section--tight reveal-strip" id="recentSection" hidden>
+  <div class="container">
+    <div class="section-head" style="margin-bottom:24px"><div><span class="eyebrow">Your history</span><h2 class="section-head__title" style="font-size:clamp(28px,3.4vw,48px)">Recently Viewed</h2></div><p class="section-head__lead">Pieces you have opened on this device.</p></div>
+    <div class="grid-products" id="recentGrid"></div>
+  </div>
+</section>
+</main>
+
+<div id="siteFooter"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/wedding-data.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/ai.js"></script>
+<script src="assets/js/cart.js"></script>
+</body>
+</html>

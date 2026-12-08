@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout | LUXE VOGUE</title>
+<meta name="description" content="Demonstration checkout for LUXE VOGUE — no real payment is processed.">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23E2530F'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='22' fill='%23ffffff'%3ELV%3C/text%3E%3C/svg%3E">
+</head>
+<body data-page="checkout">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="siteHeader"></div>
+
+<main id="main">
+<section class="page-hero page-hero--slim">
+  <div class="page-hero__media"><img src="images/banners/banner-official.jpg" alt=""></div>
+  <div class="container page-hero__inner">
+    <nav aria-label="Breadcrumb"><ol class="breadcrumb breadcrumb--light"><li><a href="index.html">Home</a></li><li><a href="cart.html">Bag</a></li><li aria-current="page">Checkout</li></ol></nav>
+    <span class="eyebrow" style="margin-top:18px">LUXE VOGUE</span>
+    <h1 class="page-hero__title" style="font-size:clamp(34px,4.6vw,68px)">Checkout</h1>
+    <p class="page-hero__lead">Complete your demonstration order — no real payment is processed.</p>
+  </div>
+</section>
+<section class="section section--ivory section--tight">
+  <div class="container">
+    <div class="steps" id="coSteps" aria-label="Checkout progress">
+      <div class="step is-active" data-step="1">1 · Delivery</div>
+      <div class="step" data-step="2">2 · Shipping &amp; Payment</div>
+      <div class="step" data-step="3">3 · Review</div>
+    </div>
+    <div class="checkout-layout"><div id="coMain"></div><aside class="summary" id="coSummary"></aside></div>
+    <div id="coDone" hidden></div>
+  </div>
+</section>
+</main>
+
+<div id="siteFooter"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/wedding-data.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/ai.js"></script>
+<script src="assets/js/cart.js"></script>
+</body>
+</html>

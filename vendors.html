@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vendor Stores | LUXE VOGUE</title>
+<meta name="description" content="Verified independent vendor stores on LUXE VOGUE, and how to apply to sell your own label.">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23E2530F'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='22' fill='%23ffffff'%3ELV%3C/text%3E%3C/svg%3E">
+</head>
+<body data-page="vendors">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="siteHeader"></div>
+
+<main id="main">
+<div id="vendorDirectory">
+<section class="page-hero">
+  <div class="page-hero__media"><img src="images/banners/banner-vendors.jpg" alt="" fetchpriority="high"></div>
+  <div class="container page-hero__inner">
+    <nav aria-label="Breadcrumb"><ol class="breadcrumb breadcrumb--light"><li><a href="index.html">Home</a></li><li aria-current="page">Vendor Stores</li></ol></nav>
+    <span class="eyebrow" style="margin-top:18px">MARKETPLACE</span>
+    <h1 class="page-hero__title">Vendor Stores</h1>
+    <p class="page-hero__lead">Verified independent stores with transparent commissions, ratings and fulfilment — plus the LUXE VOGUE Official Store.</p>
+  </div>
+</section>
+<section class="section section--ivory section--tight">
+  <div class="container">
+    <div class="grid-products grid-products--3" id="vendorGrid"></div>
+  </div>
+</section></div>
+<div id="storeView" hidden></div>
+<section class="section section--beige section--tight" id="apply">
+  <div class="container">
+    <div class="apply-wrap">
+      <div>
+        <span class="eyebrow">Become a vendor</span>
+        <h2 class="display" style="font-size:clamp(30px,3.8vw,56px);margin:10px 0 14px">Sell on LUXE VOGUE</h2>
+        <p class="muted" style="line-height:1.8;max-width:520px">We list verified independent designers and studios alongside the house label. You keep your brand, your pricing and your customer relationships — we handle discovery, checkout and delivery.</p>
+        <dl class="spec-list" style="margin:22px 0">
+          <dt>Commission</dt><dd>12% on ready-to-wear, footwear, bags and accessories</dd>
+          <dt>Fine jewellery</dt><dd>10% on jewellery, watches and bridal</dd>
+          <dt>Payouts</dt><dd>Weekly, after the order is marked delivered</dd>
+          <dt>Approval</dt><dd>Reviewed within 2 business days</dd>
+        </dl>
+        <div class="form-card">
+          <h3>Refer a designer</h3>
+          <p class="form-note" style="margin:0 0 12px">Share your referral link. When a studio joins through it, the application is tagged to you.</p>
+          <div class="coupon"><label class="sr-only" for="refInput">Referral link</label><input class="input" id="refInput" readonly><button class="btn btn--dark btn--sm" type="button" data-action="copy-ref">Copy</button></div>
+        </div>
+      </div>
+      <div>
+        <form class="form-card" id="vendorForm">
+          <h3>Vendor Application</h3>
+          <div class="form-grid">
+            <label class="field"><span>Store / brand name *</span><input class="input" name="store" required placeholder="Oma Couture"></label>
+            <label class="field"><span>Owner / designer *</span><input class="input" name="owner" required placeholder="Oma Nwachukwu"></label>
+            <label class="field"><span>Email *</span><input class="input" name="email" type="email" required placeholder="you@example.com"></label>
+            <label class="field"><span>Phone (WhatsApp) *</span><input class="input" name="phone" type="tel" required placeholder="+234 800 000 0000"></label>
+            <label class="field"><span>City *</span><input class="input" name="city" required placeholder="Port Harcourt"></label>
+            <label class="field"><span>Category *</span><select class="select" name="category" required><option value="">Select a category</option><option>Womenswear</option><option>Menswear</option><option>Footwear</option><option>Bags &amp; Leather</option><option>Jewellery &amp; Watches</option><option>Bridal</option><option>Streetwear</option><option>Accessories</option></select></label>
+            <label class="field"><span>Year established</span><input class="input" name="since" placeholder="2019"></label>
+            <label class="field"><span>Proposed commission</span><select class="select" name="commission"><option value="12">12% — standard</option><option value="10">10% — jewellery, watches, bridal</option><option value="15">15% — emerging label</option></select></label>
+            <label class="field"><span>Instagram</span><input class="input" name="instagram" placeholder="@omabouture"></label>
+            <label class="field"><span>Website</span><input class="input" name="website" placeholder="https://"></label>
+            <label class="field span-2"><span>About the brand *</span><textarea class="textarea" name="bio" required placeholder="What you make, your materials, where you ship from…"></textarea></label>
+          </div>
+          <button class="btn btn--gold" type="submit" style="margin-top:18px">Submit application</button>
+          <p class="form-note">Demonstration form — your application is stored in this browser and appears in the owner dashboard.</p>
+        </form>
+        <div id="vendorSuccess" hidden></div>
+        <div id="myApps"></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div id="siteFooter"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/wedding-data.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/ai.js"></script>
+<script src="assets/js/vendors.js"></script>
+</body>
+</html>

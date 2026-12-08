@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Product Details | LUXE VOGUE</title>
+<meta name="description" content="Product details, materials, sizes, reviews and styling recommendations from the LUXE VOGUE catalogue.">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23E2530F'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='22' fill='%23ffffff'%3ELV%3C/text%3E%3C/svg%3E">
+</head>
+<body data-page="product">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="siteHeader"></div>
+
+<main id="main">
+<section class="section section--ivory section--tight">
+  <div class="container">
+    <nav aria-label="Breadcrumb"><ol class="breadcrumb" style="margin-bottom:22px"><li><a href="index.html">Home</a></li><li><a href="women.html" id="crumbDept">Shop</a></li><li aria-current="page" id="crumbName">Product</li></ol></nav>
+    <div class="pdp" id="pdp"></div>
+    <div class="pdp__tabs" id="pdpTabs">
+      <div class="tabs" role="tablist" aria-label="Product information">
+        <button class="tab is-active" data-tab="details" role="tab" aria-selected="true">Details</button>
+        <button class="tab" data-tab="care" role="tab" aria-selected="false">Material &amp; Care</button>
+        <button class="tab" data-tab="shipping" role="tab" aria-selected="false">Shipping &amp; Returns</button>
+        <button class="tab" data-tab="reviews" role="tab" aria-selected="false">Reviews</button>
+      </div>
+      <div class="tab-panel is-active" id="tab-details" role="tabpanel"></div>
+      <div class="tab-panel" id="tab-care" role="tabpanel"></div>
+      <div class="tab-panel" id="tab-shipping" role="tabpanel"></div>
+      <div class="tab-panel" id="tab-reviews" role="tabpanel"></div>
+    </div>
+  </div>
+</section>
+<section class="section section--beige section--tight" id="compSection">
+  <div class="container">
+    <div class="section-head" style="margin-bottom:24px"><div><span class="eyebrow">Styled to match</span><h2 class="section-head__title" style="font-size:clamp(28px,3.4vw,48px)">Complete Your Look</h2></div><p class="section-head__lead">In-stock pieces from the live catalogue that pair with this item.</p></div>
+    <div class="grid-products" id="compGrid"></div>
+  </div>
+</section>
+<section class="section section--ivory section--tight" id="simSection">
+  <div class="container">
+    <div class="section-head" style="margin-bottom:24px"><div><span class="eyebrow">More to explore</span><h2 class="section-head__title" style="font-size:clamp(28px,3.4vw,48px)">More Like This</h2></div><p class="section-head__lead">From the same category.</p></div>
+    <div class="grid-products" id="simGrid"></div>
+  </div>
+</section>
+<section class="section section--beige section--tight" id="recentSection" hidden>
+  <div class="container">
+    <div class="section-head" style="margin-bottom:24px"><div><span class="eyebrow">Your history</span><h2 class="section-head__title" style="font-size:clamp(28px,3.4vw,48px)">Recently Viewed</h2></div><p class="section-head__lead">Pieces you have opened on this device.</p></div>
+    <div class="grid-products" id="recentGrid"></div>
+  </div>
+</section>
+</main>
+
+<div id="siteFooter"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/wedding-data.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/layout.js"></script>
+<script src="assets/js/ai.js"></script>
+<script src="assets/js/product.js"></script>
+</body>
+</html>
