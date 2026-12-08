@@ -267,12 +267,24 @@
   /* ---------- Runtime performance ---------- */
   // Let the browser decode images off the main rendering path and defer
   // below-the-fold downloads. Keep the brand mark and hero image eager.
-  document.querySelectorAll('img').forEach((img) => {
+  const optimiseImage = (img) => {
     const isCritical = img.closest('.site-header, .hero') || img.fetchPriority === 'high';
     img.decoding = 'async';
     if (!isCritical && !img.hasAttribute('loading')) img.loading = 'lazy';
     if (!isCritical && img.loading === 'lazy' && 'fetchPriority' in img) img.fetchPriority = 'low';
-  });
+  };
+  document.querySelectorAll('img').forEach(optimiseImage);
+  // Product grids and carousels are populated after this file runs.
+  if ('MutationObserver' in window) {
+    const imageObserver = new MutationObserver((records) => {
+      records.forEach((record) => record.addedNodes.forEach((node) => {
+        if (node.nodeType !== 1) return;
+        if (node.matches && node.matches('img')) optimiseImage(node);
+        if (node.querySelectorAll) node.querySelectorAll('img').forEach(optimiseImage);
+      }));
+    });
+    imageObserver.observe(document.body, { childList: true, subtree: true });
+  }
 
   /* ---------- Scroll reveal ---------- */
   let io = null;
