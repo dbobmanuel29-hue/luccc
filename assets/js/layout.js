@@ -264,6 +264,16 @@
   const onScroll = () => hw.classList.toggle('is-scrolled', window.scrollY > 24);
   window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
+  /* ---------- Runtime performance ---------- */
+  // Let the browser decode images off the main rendering path and defer
+  // below-the-fold downloads. Keep the brand mark and hero image eager.
+  document.querySelectorAll('img').forEach((img) => {
+    const isCritical = img.closest('.site-header, .hero') || img.fetchPriority === 'high';
+    img.decoding = 'async';
+    if (!isCritical && !img.hasAttribute('loading')) img.loading = 'lazy';
+    if (!isCritical && img.loading === 'lazy' && 'fetchPriority' in img) img.fetchPriority = 'low';
+  });
+
   /* ---------- Scroll reveal ---------- */
   let io = null;
   LV.reveal = function (root) {
